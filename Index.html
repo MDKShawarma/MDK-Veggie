@@ -1,0 +1,131 @@
+!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MDK Veggie</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background-color: #DA291C;
+      color: #FFC72C;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    header h1 {
+      font-size: 2.4rem;
+      margin-bottom: 8px;
+    }
+    header p {
+      font-size: 1.1rem;
+    }
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+    .category {
+      margin-bottom: 25px;
+      padding-bottom: 15px;
+      border-bottom: 1px dashed #ddd;
+    }
+    .category h2 {
+      color: #DA291C;
+      margin-bottom: 12px;
+      font-size: 1.6rem;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+    .price {
+      font-weight: bold;
+      color: #DA291C;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #eee;
+      font-size: 0.95rem;
+      color: #555;
+    }
+    .badge {
+      background-color: #4CAF50;
+      color: white;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      margin-left: 6px;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      .item { flex-direction: column; }
+      .price { margin-top: 4px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌱 MDK VEGGIE</h1>
+  <p>El sabor que cuida</p>
+</header>
+
+<div class="container">
+
+  <div class="category">
+    <h2>🍔 Hamburguesas</h2>
+    <div class="item"><span>Big Falafel Classic <span class="badge">Vegano</span></span> <span class="price">$8.000</span></div>
+    <div class="item"><span>Shawarma Veggie <span class="badge">Vegano</span></span> <span class="price">$9.000</span></div>
+    <div class="item"><span>Quinoa Crunch <span class="badge">Vegano</span></span> <span class="price">$8.500</span></div>
+    <div class="item"><span>Chick’n Style <span class="badge">Vegano</span></span> <span class="price">$8.000</span></div>
+  </div>
+
+  <div class="category">
+    <h2>🍟 Acompañamientos</h2>
+    <div class="item"><span>Papas fritas crujientes</span> <span class="price">$3.000</span></div>
+    <div class="item"><span>Aros de cebolla</span> <span class="price">$2.500</span></div>
+    <div class="item"><span>Palitos de zanahoria + hummus</span> <span class="price">$2.000</span></div>
+  </div>
+
+  <div class="category">
+    <h2>🥙 Wraps & Snacks</h2>
+    <div class="item"><span>Wrap Falafel Express</span> <span class="price">$7.000</span></div>
+    <div class="item"><span>Fatay Veggie</span> <span class="price">$3.000</span></div>
+    <div class="item"><span>Deditos de berenjena</span> <span class="price">$1.500</span></div>
+  </div>
+
+  <div class="category">
+    <h2>🥤 Bebidas</h2>
+    <div class="item"><span>Gaseosas</span> <span class="price">$3.000</span></div>
+    <div class="item"><span>Agua mineral</span> <span class="price">$2.500</span></div>
+    <div class="item"><span>Limonada natural</span> <span class="price">$3.500</span></div>
+  </div>
+
+  <div class="category">
+    <h2>🍽 Menús Combinados</h2>
+    <div class="item"><span>Menú Falafel (Hamburguesa + Papas + Gaseosa)</span> <span class="price">$12.000</span></div>
+    <div class="item"><span>Menú Shawarma</span> <span class="price">$13.000</span></div>
+    <div class="item"><span>Menú Light</span> <span class="price">$11.000</span></div>
+  </div>
+
+</div>
+
+<footer>
+  📲 Pedí por WhatsApp: <strong>11 5838 1838</strong><br>
+  🌱 100% vegetal • Opciones sin gluten • Empaque eco
+</footer>
+
+</body>
+</html>
